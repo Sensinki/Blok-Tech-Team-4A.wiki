@@ -1,0 +1,20 @@
+## [Home 🏠 ](https://github.com/Sensinki/Blok-tech/wiki)
+
+## Overview 
+* [Task management and Requirements ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Task-management-and-Requirements)
+
+## Design 
+* [Style Guide ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Style-Guide)
+* [Wireflow](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Wireflow)
+* [Games ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Games)
+
+## Features
+* [Account 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Account)
+* [Matching 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Matching)
+* [Chat 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Chat)
+* [Liking 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Like)
+
+## Topics
+* [WebSockets 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/WebSockets)
+* [API's 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/API's)
+* [JavaScript 💻](https://github.com/Sensinki/Blok-tech/wiki/JavaScript-%F0%9F%92%BB)
