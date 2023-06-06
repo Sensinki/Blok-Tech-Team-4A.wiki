@@ -1,4 +1,4 @@
-## [Home 🏠 ](https://github.com/Sensinki/Blok-tech/wiki)
+## [Home 🏠](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki)
 
 ## Overview 
 * [Task management and Requirements ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Task-management-and-Requirements)
