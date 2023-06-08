@@ -19,4 +19,4 @@
 * [WebSockets 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/WebSockets)
 * [API's 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/API's)
 * [JavaScript 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Javascript)
-* [Coding Standarts 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Coding-standarts)
+* [Coding Standards 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Coding-standards)
