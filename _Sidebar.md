@@ -12,13 +12,14 @@
 ## Features
 * [Account 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Account)
 * [Matching 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Matching)
-* [Chat 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Chat)
+* [Chat - Donna 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Chat)
 * [Liking 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Like)
 
 ## Topics
-* [WebSockets 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/WebSockets)
+* [WebSockets - Donna 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/WebSockets)
 * [API's 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/API's)
 * [JavaScript 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Javascript)
 * [Coding Standards 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Coding-standards)
-* [Minify and uglify 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Minify-&-Uglify)
-* [Three.js - Donna] 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Thee.js----Donna)
+* [Minify and uglify - Donna 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Minify-&-Uglify)
+* [Three.js - Donna 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Thee.js----Donna)
+
