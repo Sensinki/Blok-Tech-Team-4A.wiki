@@ -8,9 +8,8 @@ I've been wanting to explore Three.js in depth for a while, and I thought now mi
 
 When I imported the code, the main Three.js code (over 35,000 lines) produced 2,000 errors! Usually, I don't use the auto-fix feature from eslint, but this time I did, which reduced the number of errors to 800+. I had to fix those errors manually to make the code work properly and error-free. Unfortunately, that's when I decided to give up. Nevertheless, here's a video showcasing the site I created.
 
-
-https://github.com/Sensinki/Blok-Tech-Team-4A/assets/92280247/797179a8-cae4-4304-8f23-df4ab82823c5
-
+The code in question: <br>
+<img width="679" alt="Schermafbeelding 2023-06-15 om 12 30 41" src="https://github.com/Sensinki/Blok-Tech-Team-4A/assets/92280247/32c5fa84-e6af-4df3-a2c5-35426036edff">
 
 
 The errors:
@@ -18,5 +17,3 @@ The errors:
 
 
 _Geschreven door Donna Stam_
-
-
