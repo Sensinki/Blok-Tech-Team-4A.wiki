@@ -10,10 +10,10 @@
 * [Games ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Games)
 
 ## Features
-* [Account 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Account)
-* [Matching 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Matching)
+* [Account - Sena 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Account)
+* [Matching - Sang 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Matching)
 * [Chat - Donna 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Chat)
-* [Liking 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Like)
+* [Liking - Rosalie 💾](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Like)
 
 ## Topics
 * [API's 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/API's)
