@@ -1,6 +1,7 @@
 In our application, you can engage in chat conversations with other gaming enthusiasts. You have the option to like or dislike games beforehand, and based on your preferences, relevant chat discussions will appear. Once you enter a chat, you can interact with anyone who has also liked the same game.
-The server.js file sets up the server using the Express.js framework and creates an HTTP server using the http module. It also establishes a connection to a MongoDB database.
 ***
+The server.js file sets up the server using the Express and creates an HTTP server using the http module. It also establishes a connection to a MongoDB database.
+
 
 The server listens for incoming requests on a specified port and serves static files from the "static" and "public" directories. It also sets up session middleware for handling user sessions.
 
