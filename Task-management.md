@@ -3,10 +3,10 @@ tasks
 Task management team:
 
 Donna:
-- chats
+- Chats
 
 Sena:
-- Log in
+- Account
 
 Sang:
 - Like and dislike games
