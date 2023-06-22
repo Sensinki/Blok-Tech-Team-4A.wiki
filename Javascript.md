@@ -12,3 +12,5 @@ ES6 (ECMAScript 2015) offers several advantages over ES5:
 * Improved Iteration: ES6 provides better iteration capabilities.
 
 Choosing ES6 improves code readability, modularity, and developer productivity
+
+Furthermore, we also opted for ES6 because everyone in our team had already used it for assessment 1. So it would be inconvenient to convert everything back to ES5.
