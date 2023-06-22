@@ -37,3 +37,7 @@ The closeGifMenu function clears the GIF container, hiding the GIF menu.
 The gifBar function toggles the visibility of the GIF bar when the GIF button is clicked.
 
 The searchGif click event listeners toggle the "active" class on the search input and search GIF elements.
+
+***
+
+In my chat function, when JavaScript is enabled, you can send and receive messages that are displayed on the screen. If JavaScript is disabled, you can still send messages to the server and they will be stored in the database, but you won't see those messages on the screen at that time because there is a warning instructing you to enable JavaScript. Once you enable it, all previously sent messages will be displayed as well. 
