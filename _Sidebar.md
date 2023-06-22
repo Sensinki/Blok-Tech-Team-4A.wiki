@@ -5,7 +5,6 @@
 * [Requirements ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Requirement-List)
 
 ## Design 
-* [Style Guide ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Style-Guide)
 * [Wireflow ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Wireflow)
 * [Games ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Games)
 
