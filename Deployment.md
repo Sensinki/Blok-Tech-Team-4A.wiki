@@ -12,3 +12,8 @@ Overall, render.com is the perfect choice for our project because it's straightf
 
 _Written by Sena_
 
+Sources:
+* https://finddev.tools/compare/cyclicsh/vs/render-web-services
+* https://www.makeuseof.com/heroku-alternatives-free-full-stack-hosting/
+* https://en.wikipedia.org/wiki/Windows_Deployment_Services
+
