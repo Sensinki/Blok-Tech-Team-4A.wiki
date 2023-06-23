@@ -1,7 +1,6 @@
 ## [Home 🏠](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki)
 
 ## Overview 
-* [Task management ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Task-management)
 * [Requirements ✨](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Requirement-List)
 
 ## Design 
