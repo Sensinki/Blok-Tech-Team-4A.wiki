@@ -18,5 +18,6 @@
 * [JavaScript 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Javascript)
 * [Coding Standards 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Coding-standards)
 * [Minify and uglify - Donna 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Minify-&-Uglify)
+* [Deployment - Sena 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Deployment)
 * [Three.js - Donna 💻](https://github.com/Sensinki/Blok-Tech-Team-4A/wiki/Three.js)
 
