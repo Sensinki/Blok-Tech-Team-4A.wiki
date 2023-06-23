@@ -1,4 +1,4 @@
-Our standards
+## Our standards
 
 * Using camelcase
 * Using Prettier as formatter
